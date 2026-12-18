@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ColoRawe — Your dream Nike</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Roboto:wght@300;400&family=Salsa&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="modern-normalize.css" />
+    <!-- стилі чату мають іти ДО style.css, щоб наші правки їх перебивали -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-container">
+        <a href="#" class="header-logo">
+          <img src="img/nikelogo.svg" alt="Nike Logo" />
+        </a>
+        <nav class="nav" id="nav">
+          <ul class="nav-list">
+            <li><a href="#" class="nav-link active">Main</a></li>
+            <li><a href="#benefits" class="nav-link">Benefits</a></li>
+            <li><a href="#advantages" class="nav-link">Advantages</a></li>
+            <li><a href="#reviews" class="nav-link">Reviews</a></li>
+            <li><a href="#order" class="nav-link">Order</a></li>
+            <li><a href="#contacts" class="nav-link">Contacts</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switch">
+          <a href="#" class="lang-link">Ru</a>
+          <a href="#" class="lang-link active">Eng</a>
+        </div>
+        <button
+          type="button"
+          class="burger-btn"
+          aria-label="Menu"
+          aria-controls="nav"
+        >
+          <img src="img/бургегркнопка.svg" alt="" />
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-container">
+          <div class="hero-content">
+            <div class="hero-brand">
+              <img src="img/nikelogo.svg" alt="Nike Logo" class="hero-logo" />
+              <span class="hero-brand-text">C&amp;R</span>
+            </div>
+            <h1 class="hero-title">ColoRawe</h1>
+            <p class="hero-subtitle">Your dream Nike</p>
+            <p class="hero-description">
+              On this site you can find custom Nike sneakers of your dreams.<br />
+              The original company can't create such beautiful<br />
+              sneakers as we do.<br />
+              Good luck finding your way in the world of custom sneakers.
+            </p>
+            <button type="button" class="hero-btn open-rent">
+              Buy my Nike
+            </button>
+          </div>
+          <img
+            src="img/crossovok.svg"
+            alt="Custom Nike Sneaker"
+            class="hero-sneaker"
+          />
+        </div>
+      </section>
+
+      <section class="benefits" id="benefits">
+        <div class="container benefits-container">
+          <div class="benefit-card">
+            <img src="img/Vector 2.svg" alt="" class="benefit-frame" />
+            <div class="benefit-header">
+              <span class="benefit-number">1</span>
+              <h2 class="benefit-title">Premium<br />Quality</h2>
+            </div>
+            <div class="benefit-img-wrap">
+              <img
+                src="img/Звёзды 1.svg"
+                alt="Premium Quality"
+                class="benefit-img benefit-img-stars"
+              />
+            </div>
+          </div>
+
+          <div class="benefit-card">
+            <img src="img/Vector 2.svg" alt="" class="benefit-frame" />
+            <div class="benefit-header">
+              <span class="benefit-number">2</span>
+              <h2 class="benefit-title">indelible<br />paint</h2>
+            </div>
+            <div class="benefit-img-wrap">
+              <img
+                src="img/Краски 1.svg"
+                alt="Indelible paint"
+                class="benefit-img benefit-img-paint"
+              />
+            </div>
+          </div>
+
+          <div class="benefit-card">
+            <img src="img/Vector 2.svg" alt="" class="benefit-frame" />
+            <div class="benefit-header">
+              <span class="benefit-number">3</span>
+              <h2 class="benefit-title">Fast<br />shipping</h2>
+            </div>
+            <div class="benefit-img-wrap">
+              <img
+                src="img/Грузан 1.png"
+                alt="Fast shipping"
+                class="benefit-img benefit-img-truck"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec3" id="advantages">
+        <div class="shoe-wrapper">
+          <img class="bigshoe" src="img/Найк роз голуб 2.png" alt="Nike" />
+        </div>
+        <h2 class="material">10% fabric 40% natural fabric 50% polyester</h2>
+      </section>
+
+      <section class="sec4" id="reviews">
+        <h2 class="rev">Reviews</h2>
+        <div class="tatodiv">
+          <img class="tsveti" src="img/цветы 2 1.png" alt="" />
+          <div class="boxes">
+            <div class="box1">
+              <h3>
+                Sneakers are very <br />
+                comfortable and well <br />
+                painted, nothing has <br />
+                worn off in a year.
+              </h3>
+              <p>25.11</p>
+              <div class="profile">
+                <img src="img/Ellipse 17.png" alt="" />
+                <div class="user">
+                  <p>John Teylor</p>
+                  <p>With us from 2018</p>
+                </div>
+              </div>
+            </div>
+            <div class="box2">
+              <h3>
+                I'm very happy with <br />
+                this color scheme. <br />
+                They match all my <br />clothes
+              </h3>
+              <p>05.01</p>
+              <div class="profile">
+                <img src="img/Ellipse 18.png" alt="" />
+                <div class="user">
+                  <p>Elizabeth Garsia</p>
+                  <p>With us from 2020</p>
+                </div>
+              </div>
+            </div>
+            <div class="box3">
+              <h3>
+                Just right if you need <br />
+                to go to a party. <br />
+                I use them actively, <br />
+                the paint is super.
+              </h3>
+              <p>25.11</p>
+              <div class="profile">
+                <img src="img/Ellipse 19.png" alt="" />
+                <div class="user">
+                  <p>Tom Maquare</p>
+                  <p>With us from 2019</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="order" id="order">
+        <div class="order__container">
+          <h2 class="order__title">Order</h2>
+
+          <form class="order__form">
+            <div class="order__email-box">
+              <input
+                class="order__input"
+                type="email"
+                name="email"
+                autocomplete="email"
+                aria-label="Email"
+                placeholder="Write your email"
+              />
+              <button class="order__confirm-btn" type="button">Confirm</button>
+            </div>
+
+            <input
+              class="order__input"
+              type="text"
+              name="country"
+              autocomplete="country-name"
+              aria-label="Country"
+              placeholder="Your Country"
+            />
+            <input
+              class="order__input"
+              type="text"
+              name="city"
+              autocomplete="address-level2"
+              aria-label="City"
+              placeholder="Your City"
+            />
+            <input
+              class="order__input"
+              type="text"
+              name="address"
+              autocomplete="street-address"
+              aria-label="Address"
+              placeholder="Your Address"
+            />
+
+            <button class="order__submit-btn" type="submit">
+              Order my Nike
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+      <div class="footer__container">
+        <div class="footer__top">
+          <div class="footer__left">
+            <p>Have a question?</p>
+            <p>Have a proposal for cooperation?</p>
+            <p>Advertising questions?</p>
+          </div>
+
+          <div class="footer__right">
+            <a href="mailto:ColoRawe_support@gmail.com">
+              ColoRawe_support@gmail.com
+            </a>
+            <a href="mailto:ColoRawe_Cooperation@gmail.com">
+              ColoRawe_Cooperation@gmail.com
+            </a>
+            <a href="mailto:ColoRawe_Advertising@gmail.com">
+              ColoRawe_Advertising@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__line"></div>
+
+        <div class="footer__bottom">
+          <div class="footer__info">
+            <p>2022 ColoRawe @All rights reserved</p>
+            <p>United States</p>
+          </div>
+
+          <div class="footer__logo">
+            <img src="img/ed69f7fa91929ff49ecafac2bfd72360 2.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Модальне вікно замовлення -->
+    <div class="modal" id="rentModal">
+      <div class="modal-content">
+        <button type="button" class="modal-close" aria-label="Close">
+          <svg
+            width="48"
+            height="48"
+            viewBox="0 0 16 16"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M4.11 2.697L2.698 4.11 6.586 8l-3.89 3.89 1.415 1.413L8 9.414l3.89 3.89 1.413-1.415L9.414 8l3.89-3.89-1.415-1.413L8 6.586l-3.89-3.89z"
+              fill="currentColor"
+            ></path>
+          </svg>
+        </button>
+
+        <div class="modal-brand">
+          <img
+            src="img/nikelogo.svg"
+            alt="Nike Logo"
+            class="modal-brand-logo"
+          />
+          <span class="modal-brand-text">C&amp;R</span>
+        </div>
+
+        <form class="modal-form">
+          <div class="payment-card">
+            <h3 class="payment-title">Payment card</h3>
+            <div class="payment-body">
+              <div class="payment-fields">
+                <label class="payment-label">
+                  <span>Card number</span>
+                  <input
+                    type="text"
+                    name="cc-number"
+                    class="payment-input payment-input-card"
+                    inputmode="numeric"
+                    autocomplete="cc-number"
+                    maxlength="19"
+                    placeholder="1111 1111 1111 1111"
+                  />
+                </label>
+                <label class="payment-label">
+                  <span>Date of ending</span>
+                  <input
+                    type="text"
+                    name="cc-exp"
+                    class="payment-input payment-input-small"
+                    inputmode="numeric"
+                    autocomplete="cc-exp"
+                    maxlength="5"
+                    placeholder="01/01"
+                  />
+                </label>
+                <label class="payment-label">
+                  <span>Secret code</span>
+                  <input
+                    type="text"
+                    name="cc-csc"
+                    class="payment-input payment-input-small"
+                    inputmode="numeric"
+                    autocomplete="cc-csc"
+                    maxlength="4"
+                    placeholder="001"
+                  />
+                </label>
+              </div>
+              <div class="payment-side">
+                <div class="payment-logos">
+                  <img
+                    src="img/Visa_Inc._logo 2.svg"
+                    alt="Visa"
+                    class="payment-logo-img"
+                  />
+                  <img
+                    src="img/мастеркард.svg"
+                    alt="MasterCard"
+                    class="payment-logo-img"
+                  />
+                </div>
+                <label class="payment-remember">
+                  <input
+                    type="checkbox"
+                    name="remember"
+                    class="payment-checkbox"
+                  />
+                  <span>Remember data</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="final-order">
+            <h2 class="order-title">Final Order</h2>
+            <input
+              type="text"
+              name="full-name"
+              class="order-input"
+              autocomplete="name"
+              aria-label="First name and last name"
+              placeholder="Write your first name and last name"
+            />
+            <input
+              type="text"
+              name="foot-size"
+              class="order-input"
+              inputmode="decimal"
+              aria-label="Foot size"
+              placeholder="Write your foot size"
+            />
+            <div class="order-preview">
+              <img
+                src="img/Найк роз голуб 4.png"
+                alt="Custom Nike Sneaker"
+                class="order-preview-img"
+              />
+            </div>
+            <p class="order-price">299$</p>
+            <button type="submit" class="order-btn">Buy my Nike</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js" defer></script>
+
+    <script type="module">
+      import { createChat } from "https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js";
+
+      createChat({
+        // проксі-функція Netlify (netlify/functions/chat.mjs)
+        webhookUrl: "/api/chat",
+        mode: "window",
+        showWelcomeScreen: false,
+        defaultLanguage: "en",
+        initialMessages: [
+          "Привіт! Я Алекс з ColoRawe 👟",
+          "Шукаєте свої ідеальні Nike? Розкажіть про стиль і розмір, а я допоможу обрати.",
+        ],
+        i18n: {
+          en: {
+            title: "Alex · ColoRawe 👟",
+            subtitle: "",
+            footer: "",
+            getStarted: "New chat",
+            inputPlaceholder: "Type your message...",
+          },
+        },
+      });
+    </script>
+  </body>
+</html>
