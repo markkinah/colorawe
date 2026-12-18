@@ -805,7 +805,7 @@ ul {
 :root {
     --chat--window--width: 340px;
     --chat--window--height: 480px;
-    --chat--window--bottom: 20px;
+    --chat--window--bottom: 70px;
     --chat--window--right: 20px;
     --chat--border-radius: 14px;
     --chat--toggle--size: 52px;
