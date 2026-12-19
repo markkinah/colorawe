@@ -1303,3 +1303,162 @@ ul {
         width: 70px;
     }
 }
+
+/* ---------- Планшет: 768px – 1100px ----------*/
+@media (min-width: 768px) and (max-width: 1100px) {
+    .container {
+        padding: 0 30px;
+    }
+
+    /* ----- header ----- */
+    .header {
+        height: 80px;
+    }
+
+    .header-logo img {
+        width: 80px;
+        height: 48px;
+    }
+
+    .nav {
+        margin-right: 24px;
+    }
+
+    .nav-list {
+        gap: clamp(12px, 2vw, 24px);
+    }
+
+    .nav-link,
+    .lang-link {
+        font-size: clamp(15px, 1.9vw, 20px);
+    }
+
+    .lang-switch {
+        gap: 8px;
+    }
+
+    /* ----- hero ----- */
+    .hero {
+        padding-top: 60px;
+        padding-bottom: 200px;
+    }
+
+    .hero-logo {
+        width: 130px;
+    }
+
+    .hero-brand-text {
+        font-size: 40px;
+    }
+
+    .hero-title {
+        font-size: clamp(72px, 11vw, 120px);
+    }
+
+    .hero-subtitle {
+        font-size: clamp(36px, 5.5vw, 60px);
+    }
+
+    .hero-description {
+        font-size: 16px;
+        margin-bottom: 32px;
+    }
+
+    .hero-btn {
+        font-size: 20px;
+        padding: 16px 48px;
+    }
+
+    .hero-sneaker {
+        top: auto;
+        bottom: -80px;
+        right: -80px;
+        width: clamp(420px, 60vw, 680px);
+    }
+
+    /* ----- benefits ----- */
+    .benefits {
+        padding: 70px 0 60px;
+    }
+
+    .benefits-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 50px 40px;
+    }
+
+    /* ----- section 3 ----- */
+    .sec3 {
+        min-height: auto;
+        padding: 70px 30px;
+    }
+
+    .bigshoe {
+        width: 100%;
+        max-width: 760px;
+    }
+
+    .material {
+        font-size: 24px;
+        padding: 20px 24px;
+    }
+
+    /* ----- reviews: картки в ряд з переносом ----- */
+    .rev {
+        font-size: 48px;
+        margin: 30px 0 10px;
+    }
+
+    .boxes {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+        padding: 20px 30px 50px;
+    }
+
+    .box1,
+    .box2,
+    .box3 {
+        height: auto;
+        min-height: 330px;
+    }
+
+    /* ----- order ----- */
+    .order {
+        padding: 60px 30px;
+    }
+
+    .order__title {
+        font-size: 48px;
+        margin-bottom: 32px;
+    }
+
+    /* ----- footer ----- */
+    .footer__container {
+        padding: 0 30px;
+    }
+
+    .footer__left p,
+    .footer__right a {
+        font-size: clamp(16px, 2.4vw, 24px);
+    }
+
+    .footer__left p:nth-child(n + 2),
+    .footer__right a:nth-child(n + 2) {
+        margin-top: 24px;
+    }
+
+    .footer__info p {
+        font-size: 18px;
+    }
+
+    /* ----- modal ----- */
+    .modal-content {
+        padding: 48px 50px 40px;
+    }
+
+    .modal-brand {
+        right: 60px;
+    }
+}
