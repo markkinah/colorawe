@@ -20,15 +20,15 @@ body {
     --c: #ffffff;
     --o: 0.16;
     position: absolute;
-    width: 47px;
-    height: 46px;
+    width: 22px;
+    height: 22px;
     padding: 3px;
     border: 0;
     background: none;
     color: var(--c);
     cursor: default;
     pointer-events: auto;
-    opacity: 0.2;
+    opacity: var(--o);
     transform: translate(-50%, -50%) rotate(var(--rot));
     transition: opacity 0.25s ease, transform 0.25s ease;
     -webkit-tap-highlight-color: transparent;
@@ -167,7 +167,7 @@ body {
     /* на мобільному модалка на весь екран, тож лічильник лишається під нею */
     .shoe-counter {
         left: 10px;
-        bottom: 10px;
+        bottom: 72px; /* вище за плашку "Powered by Netlify" */
         z-index: 50;
         padding: 7px 12px;
         font-size: 12px;
