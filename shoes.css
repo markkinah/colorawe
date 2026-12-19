@@ -1,0 +1,190 @@
+/* =========================================================
+   МІНІ-ЧЕРЕВИЧКИ + ЛІЧИЛЬНИК
+   ========================================================= */
+
+/* шар черевичків позиціонується відносно всієї сторінки */
+body {
+    position: relative;
+}
+
+.shoe-layer {
+    position: absolute;
+    inset: 0;
+    z-index: 10;
+    pointer-events: none;
+}
+
+/* майже невидимі: проявляються лише при наведенні */
+.shoe {
+    --rot: 0deg;
+    --c: #ffffff;
+    --o: 0.16;
+    position: absolute;
+    width: 47px;
+    height: 46px;
+    padding: 3px;
+    border: 0;
+    background: none;
+    color: var(--c);
+    cursor: default;
+    pointer-events: auto;
+    opacity: 0.2;
+    transform: translate(-50%, -50%) rotate(var(--rot));
+    transition: opacity 0.25s ease, transform 0.25s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.shoe svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.shoe:hover {
+    opacity: 0.95;
+    cursor: pointer;
+    transform: translate(-50%, -50%) rotate(var(--rot)) scale(1.6);
+}
+
+/* черевик у модальному вікні: з'являється із затримкою */
+.shoe-modal {
+    z-index: 5;
+    opacity: 0;
+    transition: opacity 1.6s ease, transform 0.25s ease;
+}
+
+.shoe-modal:not(.visible) {
+    pointer-events: none;
+}
+
+.shoe-modal.visible {
+    opacity: var(--o);
+}
+
+.shoe-modal.visible:hover {
+    opacity: 0.95;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.shoe.found {
+    pointer-events: none;
+    animation: shoe-pop 0.45s ease forwards;
+}
+
+@keyframes shoe-pop {
+    0% {
+        opacity: 1;
+        transform: translate(-50%, -50%) rotate(var(--rot)) scale(1.6);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -50%) rotate(calc(var(--rot) + 180deg)) scale(2.6);
+    }
+}
+
+/* "+1", що злітає вгору при знахідці */
+.shoe-plus {
+    position: absolute;
+    z-index: 6;
+    font-family: 'Roboto', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: #ffe128;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    animation: plus-float 0.8s ease forwards;
+}
+
+@keyframes plus-float {
+    0% {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -230%);
+    }
+}
+
+/* ----- лічильник зліва внизу (над модалкою на десктопі) ----- */
+.shoe-counter {
+    position: fixed;
+    left: 16px;
+    bottom: 16px;
+    z-index: 150;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 16px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    line-height: 1;
+    color: #ffffff;
+    background: rgba(2, 22, 53, 0.88);
+    border: 1px solid rgba(0, 212, 255, 0.4);
+    border-radius: 999px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    user-select: none;
+}
+
+.shoe-counter-icon {
+    width: 22px;
+    height: 14px;
+    color: #ff68b4;
+}
+
+.shoe-counter-value {
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+}
+
+.shoe-counter.bump {
+    animation: counter-bump 0.3s ease;
+}
+
+@keyframes counter-bump {
+    50% {
+        transform: scale(1.12);
+    }
+}
+
+.shoe-counter.done {
+    border-color: #ffe128;
+    cursor: pointer;
+}
+
+/* ----- мобільний ----- */
+@media (max-width: 768px) {
+    .shoe {
+        width: 26px;
+        height: 26px;
+        padding: 5px;
+    }
+
+    /* на мобільному модалка на весь екран, тож лічильник лишається під нею */
+    .shoe-counter {
+        left: 10px;
+        bottom: 10px;
+        z-index: 50;
+        padding: 7px 12px;
+        font-size: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .shoe,
+    .shoe-modal,
+    .shoe.found,
+    .shoe-plus,
+    .shoe-counter.bump {
+        animation: none;
+        transition: none;
+    }
+
+    .shoe.found {
+        opacity: 0;
+    }
+}
